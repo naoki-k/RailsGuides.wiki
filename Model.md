@@ -22,15 +22,15 @@ MVCで言うMの部分。
 |Post  |Posts  |
 |LineItem  |line_items  |
 
-##◇ 主キー
+## ◇ 主キー
 テーブル内のデータをユニークにするためのキー。
 デフォルトではidというカラムが作られる。
 
-##◇ 外部キー
+## ◇ 外部キー
 他のテーブルと関連付けする為のキー。外部キーを繋ぎ目にしてテーブルが結合される。
 カラム名はテーブル名の複数形_id
 
-##◇ 特殊なカラム
+## ◇ 特殊なカラム
 ```
 - created_at: レコード作成時に現在の日付時刻が自動的に設定されます
 - updated_at: レコード更新時に現在の日付時刻が自動的に設定されます
@@ -40,7 +40,7 @@ MVCで言うMの部分。
 - テーブル名_count: 関連付けにおいて、所属しているオブジェクトの数をキャッシュするのに使われます。たとえば、Articleクラスにcomments_countというカラムがあり、そこにCommentのインスタンスが多数あると、ポストごとのコメント数がここにキャッシュされます。
 ```
 
-##◇ CRUD
+## ◇ CRUD
 
 ### create
 Active Recordのオブジェクトはハッシュやブロックから作成できる。
@@ -111,15 +111,15 @@ User.where(name: 'David').destroy_all
 User.destroy_all
 ```
 
-##◇ バリデーション
+## ◇ バリデーション
 save、updateメソッドは、バリデーションに失敗するとfalseを返す。
 
 [詳しくはここ](https://railsguides.jp/active_record_validations.html)
 
-##◇ コールバック
+## ◇ コールバック
 
 [詳しくはここ](https://railsguides.jp/active_record_callbacks.html)
 
-##◇ マイグレーション
+## ◇ マイグレーション
 
 マイグレーションファイルをもとにデータベーステーブルを作成する。
